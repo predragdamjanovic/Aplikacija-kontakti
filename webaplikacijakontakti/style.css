@@ -1,0 +1,49 @@
+body {
+    background: #f5f7fa;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px 0;
+}
+
+.page-header h1 {
+    font-weight: 700;
+    color: #333;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+table thead {
+    background: #007bff;
+    color: white;
+}
+
+table tbody tr:hover {
+    background: #eef4ff;
+    transition: 0.2s;
+}
+
+.btn {
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.btn-success {
+    padding: 8px 18px;
+}
+
+.container {
+    max-width: 1300px;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15); 
+    padding: 30px;
+}
